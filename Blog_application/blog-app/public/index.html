@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and global assets -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlogHub | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/main.js" defer></script>
+  <script src="/js/home.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navbar rendered dynamically -->
+  <header id="siteHeader"></header>
+
+  <!-- Hero banner section -->
+  <section class="container hero">
+    <h1>BlogHub</h1>
+    <p>Stories, tutorials, and ideas from creators around the world.</p>
+  </section>
+
+  <!-- Main home content -->
+  <main class="container">
+    <!-- Search bar section -->
+    <section class="search-wrap">
+      <input id="searchInput" class="input" type="text" placeholder="Search posts by title..." />
+    </section>
+
+    <!-- Blog post cards grid -->
+    <section id="postsGrid" class="posts-grid"></section>
+
+    <!-- Pagination controls -->
+    <section id="pagination" class="pagination"></section>
+  </main>
+
+  <!-- Footer section -->
+  <footer class="site-footer">
+    <small>&copy; 2026 BlogHub. All rights reserved.</small>
+  </footer>
+</body>
+</html>

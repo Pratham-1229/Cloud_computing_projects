@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and global assets -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlogHub | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/main.js" defer></script>
+  <script src="/js/dashboard.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navbar rendered dynamically -->
+  <header id="siteHeader"></header>
+
+  <!-- Dashboard page content -->
+  <main class="container page-card">
+    <!-- Dashboard heading and controls -->
+    <div class="dashboard-top">
+      <div>
+        <h1 style="margin: 0;">Author Dashboard</h1>
+        <p id="welcomeText" class="helper-text" style="margin: 0.35rem 0 0;">Hello, Author</p>
+      </div>
+
+      <div class="actions">
+        <a href="/create.html" class="btn btn-primary">Create New Post</a>
+        <button id="logoutBtn" class="btn btn-outline" type="button">Logout</button>
+      </div>
+    </div>
+
+    <!-- User posts table section -->
+    <div style="overflow-x: auto;">
+      <table class="dashboard-table">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="postsTableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Footer section -->
+  <footer class="site-footer">
+    <small>&copy; 2026 BlogHub. All rights reserved.</small>
+  </footer>
+</body>
+</html>

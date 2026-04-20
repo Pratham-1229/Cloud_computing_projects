@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and global assets -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlogHub | Post</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/main.js" defer></script>
+  <script src="/js/post.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navbar rendered dynamically -->
+  <header id="siteHeader"></header>
+
+  <!-- Single post container -->
+  <main class="container page-card">
+    <!-- Post header content -->
+    <h1 id="postTitle" class="post-view-title">Loading...</h1>
+    <p id="postMeta" class="post-view-meta"></p>
+
+    <!-- Cover image section -->
+    <img id="postCover" class="post-view-cover hidden" alt="Post cover image" />
+
+    <!-- Post rich text content -->
+    <article id="postContent" class="post-content"></article>
+
+    <!-- Author-only controls -->
+    <div id="authorActions" class="actions hidden" style="margin-top: 1.25rem;">
+      <a id="editPostBtn" class="btn btn-outline" href="#">Edit</a>
+      <button id="deletePostBtn" class="btn btn-danger" type="button">Delete</button>
+    </div>
+
+    <!-- Navigation actions -->
+    <div class="actions" style="margin-top: 1.25rem;">
+      <a href="/index.html" class="btn btn-primary">Back to Home</a>
+    </div>
+  </main>
+
+  <!-- Footer section -->
+  <footer class="site-footer">
+    <small>&copy; 2026 BlogHub. All rights reserved.</small>
+  </footer>
+</body>
+</html>

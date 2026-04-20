@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and global assets -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlogHub | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/main.js" defer></script>
+  <script src="/js/login.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navbar rendered dynamically -->
+  <header id="siteHeader"></header>
+
+  <!-- Login form container -->
+  <main class="container page-card" style="max-width: 500px;">
+    <h1>Login</h1>
+
+    <!-- Login form section -->
+    <form id="loginForm" novalidate>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" class="input" type="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input id="password" class="input" type="password" required />
+      </div>
+
+      <p id="loginError" class="error-text"></p>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="submit">Login</button>
+      </div>
+    </form>
+
+    <!-- Auth navigation links -->
+    <p class="helper-text" style="margin-top: 1rem;">
+      New here? <a href="/register.html" style="color: var(--primary);">Create an account</a>
+    </p>
+  </main>
+
+  <!-- Footer section -->
+  <footer class="site-footer">
+    <small>&copy; 2026 BlogHub. All rights reserved.</small>
+  </footer>
+</body>
+</html>

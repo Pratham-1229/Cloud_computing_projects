@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grades | Student Management</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="grades">
+  <div class="page">
+    <aside class="sidebar">
+      <div class="logo">Student RMS</div>
+      <a class="nav-link" data-page="dashboard" href="index.html">Dashboard</a>
+      <a class="nav-link" data-page="students" href="students.html">Students</a>
+      <a class="nav-link" data-page="courses" href="courses.html">Courses</a>
+      <a class="nav-link" data-page="grades" href="grades.html">Grades</a>
+      <a class="nav-link" data-page="reports" href="reports.html">Reports</a>
+      <button class="btn btn-outline" id="logout-btn" style="margin-top:20px; width:100%;">Logout</button>
+    </aside>
+
+    <main class="main">
+      <div class="topbar"><h1>Grades Entry</h1></div>
+
+      <section class="card">
+        <div class="stepper">
+          <div class="step active" data-step="1">1. Select Student</div>
+          <div class="step" data-step="2">2. Select Course</div>
+          <div class="step" data-step="3">3. Enter Marks</div>
+        </div>
+
+        <form id="grade-form">
+          <div id="step-1" class="step-panel">
+            <div class="form-group"><label for="grade-student">Student</label><select id="grade-student" required></select></div>
+          </div>
+          <div id="step-2" class="step-panel" style="display:none;">
+            <div class="form-group"><label for="grade-course">Course</label><select id="grade-course" required></select></div>
+          </div>
+          <div id="step-3" class="step-panel" style="display:none;">
+            <div class="form-grid">
+              <div class="form-group"><label for="marksObtained">Marks Obtained</label><input type="number" id="marksObtained" min="0" max="100" required /></div>
+              <div class="form-group"><label for="totalMarks">Total Marks</label><input type="number" id="totalMarks" value="100" min="1" /></div>
+              <div class="form-group"><label for="gradeSemester">Semester</label><input type="number" id="gradeSemester" min="1" max="8" required /></div>
+              <div class="form-group"><label for="gradeRemarks">Remarks</label><input type="text" id="gradeRemarks" /></div>
+            </div>
+          </div>
+
+          <div class="controls" style="margin-top:12px;">
+            <button type="button" class="btn btn-outline" id="prev-step">Back</button>
+            <button type="button" class="btn btn-outline" id="next-step">Next</button>
+            <button type="submit" class="btn btn-primary" id="save-grade" style="display:none;">Save Grade</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card" style="margin-top:14px;">
+        <h3 style="margin-bottom:8px;">Grades List</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Student</th><th>Course</th><th>Marks</th><th>Grade</th><th>Semester</th><th>Actions</th></tr></thead>
+            <tbody id="grades-table"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/grades.js"></script>
+</body>
+</html>

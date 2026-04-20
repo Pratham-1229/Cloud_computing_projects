@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Students | Student Management</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="students">
+  <div class="page">
+    <aside class="sidebar">
+      <div class="logo">Student RMS</div>
+      <a class="nav-link" data-page="dashboard" href="index.html">Dashboard</a>
+      <a class="nav-link" data-page="students" href="students.html">Students</a>
+      <a class="nav-link" data-page="courses" href="courses.html">Courses</a>
+      <a class="nav-link" data-page="grades" href="grades.html">Grades</a>
+      <a class="nav-link" data-page="reports" href="reports.html">Reports</a>
+      <button class="btn btn-outline" id="logout-btn" style="margin-top:20px; width:100%;">Logout</button>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <h1>Students</h1>
+        <div class="controls">
+          <button class="btn btn-outline" id="export-csv">Export CSV</button>
+          <a class="btn btn-primary" href="add-student.html">Add Student</a>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input id="search" placeholder="Search by ID, name or email" />
+        <select id="department-filter"><option value="">All Departments</option></select>
+        <select id="status-filter">
+          <option value="">All Status</option>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+          <option value="graduated">Graduated</option>
+          <option value="suspended">Suspended</option>
+        </select>
+        <select id="semester-filter"><option value="">All Semesters</option></select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="sortable" data-sort="studentId">Student ID</th>
+              <th class="sortable" data-sort="firstName">Name</th>
+              <th class="sortable" data-sort="department">Department</th>
+              <th class="sortable" data-sort="semester">Semester</th>
+              <th class="sortable" data-sort="status">Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="students-table"></tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <button class="btn btn-outline" id="prev-page">Prev</button>
+        <span id="page-info">Page 1</span>
+        <button class="btn btn-outline" id="next-page">Next</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/students.js"></script>
+</body>
+</html>

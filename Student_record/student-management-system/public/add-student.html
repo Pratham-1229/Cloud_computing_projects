@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add/Edit Student | Student Management</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="students">
+  <div class="page">
+    <aside class="sidebar">
+      <div class="logo">Student RMS</div>
+      <a class="nav-link" data-page="dashboard" href="index.html">Dashboard</a>
+      <a class="nav-link" data-page="students" href="students.html">Students</a>
+      <a class="nav-link" data-page="courses" href="courses.html">Courses</a>
+      <a class="nav-link" data-page="grades" href="grades.html">Grades</a>
+      <a class="nav-link" data-page="reports" href="reports.html">Reports</a>
+      <button class="btn btn-outline" id="logout-btn" style="margin-top:20px; width:100%;">Logout</button>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <h1 id="form-title">Add Student</h1>
+        <a class="btn btn-outline" href="students.html">Back to Students</a>
+      </div>
+
+      <section class="card">
+        <form id="student-form">
+          <div class="form-grid">
+            <div class="form-group"><label for="studentId">Student ID (Auto)</label><input id="studentId" disabled placeholder="Auto-generated" /></div>
+            <div class="form-group"><label for="firstName">First Name</label><input id="firstName" required /></div>
+            <div class="form-group"><label for="lastName">Last Name</label><input id="lastName" required /></div>
+            <div class="form-group"><label for="email">Email</label><input id="email" type="email" required /></div>
+            <div class="form-group"><label for="phone">Phone</label><input id="phone" /></div>
+            <div class="form-group"><label for="dateOfBirth">Date of Birth</label><input id="dateOfBirth" type="date" /></div>
+            <div class="form-group"><label for="gender">Gender</label>
+              <select id="gender"><option value="">Select</option><option value="Male">Male</option><option value="Female">Female</option><option value="Other">Other</option></select>
+            </div>
+            <div class="form-group"><label for="department">Department</label><input id="department" required /></div>
+            <div class="form-group"><label for="semester">Semester</label><input id="semester" type="number" min="1" max="8" value="1" /></div>
+            <div class="form-group"><label for="status">Status</label>
+              <select id="status"><option value="active">Active</option><option value="inactive">Inactive</option><option value="graduated">Graduated</option><option value="suspended">Suspended</option></select>
+            </div>
+            <div class="form-group" style="grid-column:1/-1;"><label for="address">Address</label><textarea id="address"></textarea></div>
+          </div>
+          <div class="controls" style="margin-top: 12px;">
+            <button class="btn btn-primary" type="submit">Save Student</button>
+            <a class="btn btn-outline" href="students.html">Cancel</a>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/add-student.js"></script>
+</body>
+</html>

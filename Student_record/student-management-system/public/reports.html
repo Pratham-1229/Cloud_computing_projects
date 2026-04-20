@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reports | Student Management</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body data-page="reports">
+  <div class="page">
+    <aside class="sidebar">
+      <div class="logo">Student RMS</div>
+      <a class="nav-link" data-page="dashboard" href="index.html">Dashboard</a>
+      <a class="nav-link" data-page="students" href="students.html">Students</a>
+      <a class="nav-link" data-page="courses" href="courses.html">Courses</a>
+      <a class="nav-link" data-page="grades" href="grades.html">Grades</a>
+      <a class="nav-link" data-page="reports" href="reports.html">Reports</a>
+      <button class="btn btn-outline" id="logout-btn" style="margin-top:20px; width:100%;">Logout</button>
+    </aside>
+
+    <main class="main">
+      <div class="topbar"><h1>Reports & Analytics</h1></div>
+
+      <section class="card-grid">
+        <article class="card chart-card"><h3>Top Students (Avg Marks)</h3><canvas id="topStudentsChart"></canvas></article>
+        <article class="card chart-card"><h3>Department Summary</h3><canvas id="departmentChart"></canvas></article>
+        <article class="card chart-card"><h3>Pass/Fail Ratio</h3><canvas id="passFailChart"></canvas></article>
+        <article class="card chart-card"><h3>Semester Performance</h3><canvas id="semesterChart"></canvas></article>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>

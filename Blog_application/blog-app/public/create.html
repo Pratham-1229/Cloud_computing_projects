@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and global assets -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlogHub | Create Post</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/main.js" defer></script>
+  <script src="/js/create.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navbar rendered dynamically -->
+  <header id="siteHeader"></header>
+
+  <!-- Create/Edit post form container -->
+  <main class="container page-card">
+    <h1 id="formTitle">Create New Post</h1>
+
+    <!-- Post form section -->
+    <form id="postForm" novalidate>
+      <div class="form-group">
+        <label for="title">Title</label>
+        <input id="title" class="input" type="text" required />
+      </div>
+
+      <div class="form-group">
+        <label>Slug Preview</label>
+        <p id="slugPreview" class="helper-text">your-post-slug</p>
+      </div>
+
+      <div class="form-group">
+        <label for="content">Content</label>
+        <textarea id="content" required></textarea>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="coverImage">Cover Image URL (optional)</label>
+          <input id="coverImage" class="input" type="url" placeholder="https://example.com/image.jpg" />
+        </div>
+
+        <div class="form-group">
+          <label for="status">Status</label>
+          <select id="status">
+            <option value="published">Published</option>
+            <option value="draft">Draft</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="submit">Save Post</button>
+        <a class="btn btn-outline" href="/dashboard.html">Cancel</a>
+      </div>
+    </form>
+  </main>
+
+  <!-- Footer section -->
+  <footer class="site-footer">
+    <small>&copy; 2026 BlogHub. All rights reserved.</small>
+  </footer>
+</body>
+</html>

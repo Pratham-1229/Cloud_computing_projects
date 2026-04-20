@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | Student Management</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="courses">
+  <div class="page">
+    <aside class="sidebar">
+      <div class="logo">Student RMS</div>
+      <a class="nav-link" data-page="dashboard" href="index.html">Dashboard</a>
+      <a class="nav-link" data-page="students" href="students.html">Students</a>
+      <a class="nav-link" data-page="courses" href="courses.html">Courses</a>
+      <a class="nav-link" data-page="grades" href="grades.html">Grades</a>
+      <a class="nav-link" data-page="reports" href="reports.html">Reports</a>
+      <button class="btn btn-outline" id="logout-btn" style="margin-top:20px; width:100%;">Logout</button>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <h1>Course Management</h1>
+        <button class="btn btn-primary" id="open-course-modal">Add Course</button>
+      </div>
+
+      <div class="controls">
+        <input id="course-department-filter" placeholder="Filter by department" />
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Code</th><th>Course Name</th><th>Department</th><th>Credits</th><th>Semester</th><th>Instructor</th><th>Actions</th></tr></thead>
+          <tbody id="courses-table"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal" id="course-modal">
+    <div class="modal-content">
+      <div class="topbar"><h3 id="course-modal-title">Add Course</h3><button class="btn btn-outline" id="close-course-modal">Close</button></div>
+      <form id="course-form" class="form-grid">
+        <div class="form-group"><label for="courseCode">Course Code</label><input id="courseCode" required /></div>
+        <div class="form-group"><label for="courseName">Course Name</label><input id="courseName" required /></div>
+        <div class="form-group"><label for="courseDepartment">Department</label><input id="courseDepartment" required /></div>
+        <div class="form-group"><label for="credits">Credits</label><input id="credits" type="number" min="1" value="3" /></div>
+        <div class="form-group"><label for="courseSemester">Semester</label><input id="courseSemester" type="number" min="1" max="8" /></div>
+        <div class="form-group"><label for="instructor">Instructor</label><input id="instructor" /></div>
+        <div class="form-group" style="grid-column:1/-1;"><label for="description">Description</label><textarea id="description"></textarea></div>
+        <div style="grid-column:1/-1;" class="controls">
+          <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>
